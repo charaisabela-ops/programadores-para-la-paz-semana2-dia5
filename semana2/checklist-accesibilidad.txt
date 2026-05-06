@@ -1,35 +1,36 @@
 Checklist de accesibilidad – Formulario Participa
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante:Isabela Chara
+Fecha:05 mayo 2026
+Nombre de la rama:isabela_chara_gutierrez
 
 1. ¿El formulario tiene un título claro?
-Respuesta:
+Respuesta:Si, comunica de forma directa el propósito del formulario, indicando que la participación contribuye a mejorar la comunicación de su comunidad.
 
 2. ¿El formulario explica para qué se usará la información?
-Respuesta:
+Respuesta:Si, indica que sera usada con fines de participación y organización comunitaria, lo que genera confianza y transparencia.
 
 3. ¿Cada campo tiene un label o etiqueta visible?
-Respuesta:
+Respuesta:Sí. Todos los campos están etiquetados, lo que facilita la comprensión del formulario y  ayuda a completarlo.
 
 4. ¿El lenguaje usado es sencillo y comprensible?
-Respuesta:
+Respuesta:Sí. El formulario usa un lenguaje claro y accesible.
 
 5. ¿El formulario evita pedir datos innecesarios?
-Respuesta:
+Respuesta:Si, solo solicita la informacion esencial para cumplir el objetivo del formulario.
 
 6. ¿El campo principal permite escribir una propuesta o mensaje de forma clara?
-Respuesta:
+Respuesta:Sí. El área de texto es amplia y se puede expresar l idea con comodidad.
 
 7. ¿El formulario incluye una casilla o mensaje de consentimiento?
-Respuesta:
+Respuesta:Si,  cuenta con la casilla de verificacion y garantiza que se esta de acuerdo con el uso de su informacion
 
 8. ¿El botón de envío tiene un texto claro?
-Respuesta:
+Respuesta: Si, se puede ver con claridad que es para enviar el formulario cuando termine de llenarlo.
 
 9. ¿La página se puede leer con facilidad?
-Respuesta:
+Respuesta:Sí. El fondo, texto y tamaño de letra son adecuados y hacen que el contenido sea visualmente accesible y cómodo de leer.
 
 10. ¿Qué mejorarías del formulario para que más personas puedan usarlo?
-Respuesta:
+Respuesta: Se podría agregar una opción de selección de barrio o zona, para organizar mejor las propuestas por sector.
+
